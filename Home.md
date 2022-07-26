@@ -51,3 +51,6 @@
 |[IDSLCCDB000011](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000011)|PMC - open access|Integrated analysis of plasma and single immune cells uncovers metabolic changes in individuals with COVID-19|387|1050|Blood|Metabolon Inc|
 |[IDSLCCDB000012](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000012)|PMC - open access|High-throughput mediation analysis of human proteome and metabolome identifies mediators of post-bariatric surgical diabetes control|131|723|Blood|Metabolon Inc|
 |[IDSLCCDB000013](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000013)|PMC - open access|Development of a multiomics model for identification of predictive biomarkers for COVID-19 severity: a retrospective cohort study|637|1892|Blood|Metabolon Inc|
+|[IDSLCCDB000014](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000014)|Figshare|Qatar Metabolomics Study on Diabetes|358|501|Blood|Metabolon Inc|
+|[IDSLCCDB000015](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000015)|Figshare|Qatar Metabolomics Study on Diabetes|360|734|Urine|Metabolon Inc|
+|[IDSLCCDB000016](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000016)|Figshare|Qatar Metabolomics Study on Diabetes|330|289|Saliva|Metabolon Inc|
