@@ -47,4 +47,4 @@
 |[ST001231](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST001231)|Metabolomics WorkBench|Plasma untargeted metabolomics study of pulmonary tuberculosis|159|17146|Blood|Zhengjiang University|
 |[IDSLCCDB00008](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB00008)|PMC - open access|Microbiome and metabolome features of the cardiometabolic disease spectrum|1773|1513|Blood|Metabolon Inc|
 |[IDSLCCDB00009](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB00009)|PMC - open access|Clinical diagnosis of metabolic disorders using untargeted metabolomic profiling and disease-specific networks learned from profiling data|337|2274|Blood|Metabolon Inc|
-
+|[IDSLCCDB000010](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000010)|PMC - open access|Plasma metabolomics reveals disrupted response and recovery following maximal exercise in myalgic encephalomyelitis/chronic fatigue syndrome|404|1157|Blood|Metabolon Inc|
