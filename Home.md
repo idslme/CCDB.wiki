@@ -46,4 +46,5 @@
 |[ST000954](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST000954)|Metabolomics WorkBench|Explore Metabolites and Pathways Associated Increased Airway Hyperresponsiveness in Asthma|55|7930|Blood|UoF (SECIM)|
 |[ST001231](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST001231)|Metabolomics WorkBench|Plasma untargeted metabolomics study of pulmonary tuberculosis|159|17146|Blood|Zhengjiang University|
 |[IDSLCCDB00008](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB00008)|PMC - open access|Microbiome and metabolome features of the cardiometabolic disease spectrum|1773|1513|Blood|Metabolon Inc|
+|[IDSLCCDB00009](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB00009)|PMC - open access|Clinical diagnosis of metabolic disorders using untargeted metabolomic profiling and disease-specific networks learned from profiling data|337|2274|Blood|Metabolon Inc|
 
