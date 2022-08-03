@@ -54,3 +54,4 @@
 |[IDSLCCDB000015](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000015)|Figshare|Qatar Metabolomics Study on Diabetes|360|734|Urine|Metabolon Inc|
 |[IDSLCCDB000016](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000016)|Figshare|Qatar Metabolomics Study on Diabetes|330|289|Saliva|Metabolon Inc|
 |[IDSLCCDB000017](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000017)|Figshare|Probiotics in overweight and obese human subjects|95|1121|Blood|Metabolon Inc|
+|[IDSLCCDB000018](https://chemcor.idsl.site/originaldata/metabolon/#?studyid=IDSLCCDB000017)|Scientific Data|Compilation of longitudinal gut microbiome, serum metabolome, and clinical data in acute myeloid leukemia|260|945|Blood|Metabolon Inc|
