@@ -1,6 +1,6 @@
 S.No.|Accession ID|Database|Title|Number of Samples|Number of Peaks|Specimen|Source|
 |---|------------|--------|-----|-----------------|---------------|--------|------|
-1|[ST000923](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST000923)|<sub>Metabolomics WorkBench|Longitudinal Metabolomics of the Human Microbiome in Inflammatory Bowel Disease</sub>|546|81867|Stool|Broad Institute of MIT and Harvard|
+1|[ST000923](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST000923)|Metabolomics WorkBench|Longitudinal Metabolomics of the Human Microbiome in Inflammatory Bowel Disease Broad Institute of MIT and Harvard |546|81867|Stool||
 2|[ST001000](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST001000)|Metabolomics WorkBench|Gut microbiome structure and metabolic activity in inflammatory bowel disease|220|8847|Stool|Broad Institute of MIT and Harvard|
 3|[ST001192](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST001192)|Metabolomics WorkBench|A library of human gut bacterial isolates paired with longitudinal multiomics data enables mechanistic microbiome research|180|54402|Stool|Broad Institute of MIT and Harvard|
 4|[ST001520](https://chemcor.idsl.site/originaldata/allpeaks/#?studyid=ST001520)|Metabolomics WorkBench|Stool unknowns profiled using hybrid nontargeted methods (part-II)|166|54014|Stool|Broad Institute of MIT and Harvard|
